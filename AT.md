@@ -1,3 +1,8 @@
+# Motherboard versions
+
+* 5170
+* 5162
+
 # Chipset
 
 * 6818 (Real Time Clock)
