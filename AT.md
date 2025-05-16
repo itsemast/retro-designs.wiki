@@ -1,7 +1,14 @@
 # Motherboard versions
 
-* 5170
+* 5170 Type 1
+* 5170 Type 2
+* 5170 Type 3
 * 5162
+
+# Socket
+
+* PGA-68 80286 CPU
+* DIP-40 80287 FPU
 
 # Chipset
 
@@ -13,3 +20,14 @@
 * 8237 (DMA Controller)
 * 8254 (Programmable Interval Timer)
 * 8259 (Programmable Interrupt Controller)
+
+# BIOS
+
+* 01/10/84 for 5170 Type 1
+* 06/10/85 for 5170 Type 2
+* 11/15/85 for 5170 Type 3
+* 04/21/86 for 5162
+
+# Keyboard
+
+DIN-5, compatible with PS/2
