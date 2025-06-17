@@ -7,8 +7,8 @@
 
 # Socket
 
-* DIP-40 [8088 CPU]
-* DIP-40 [8087 FPU]
+* DIP-40 [[8088 CPU]]
+* DIP-40 [[8087 FPU]]
 
 # Chipset
 
