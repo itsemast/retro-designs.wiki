@@ -1,3 +1,5 @@
+**8284 Clock Generator and Driver**
+
 8284 clock generator that provides clock frequency, ready and reset signal.
 
 Packages: **DIP-18N**
