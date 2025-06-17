@@ -12,12 +12,12 @@
 
 # Chipset
 
-* 8237 (DMA Controller)
-* 8253 (Programmable Interval Timer)
-* 8255 (Programmable Peripheral Interface)
-* 8259 (Programmable Interrupt Controller)
-* 8284 (Clock Generator and Driver)
-* 8288 (Bus Controller)
+* [[8237 DMAC]]
+* [[8253 PIT]]
+* [[8255 PPI]]
+* [[8259 PIC]]
+* [[8284 Clock Generator]]
+* [[8288 Bus Controller]]
 
 # BIOS
 
