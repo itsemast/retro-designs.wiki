@@ -6,6 +6,7 @@ Known variants:
 
 * Intel P8042AH
 * Intel N8242PC
+* Intel P8742AH
 * SARC 6042A
 * AMI AMIKEY™-2
 * Holtek HT6542
