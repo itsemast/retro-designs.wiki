@@ -2,7 +2,7 @@
 
 8284 clock generator that provides clock frequency, ready and reset signal.
 
-Packages: **DIP-18N**
+Packages: **DIP-18N**, **LCC-20**, **SOP-24**, **SOP-20**
 
 Known variants:
 
