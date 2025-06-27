@@ -14,7 +14,7 @@
 
 * 6818 (Real Time Clock)
 * 74LS612 (Memory Mapper)
-* [[8042 Keyboard Controller]]
+* [[8042 KBC]]
 * 82284 (Clock Generator/Ready Interface)
 * 82288 (Bus Controller)
 * [[8237 DMAC]]
