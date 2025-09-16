@@ -11,4 +11,4 @@
 # Computers
 
 * [PC/XT](PC-XT)
-* [AT/XT 286](AT)
+* [AT/XT 286](PC-AT)
