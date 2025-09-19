@@ -2,7 +2,7 @@
 
 The 8288 bus controller is used to control the bus signals for interfaceing with memory and I/O devices.
 
-Package: **DIP-20**, **LCC-20**, **SOP-24**
+Package: **DIP-20**, **LCC-20**, **SOP-20**, **SOP-24**
 
 Known variants:
 
@@ -36,7 +36,9 @@ Known variants:
 |              | VL82C88-10PC | 10 MHz      | PDIP-20 |               | CMOS        |
 |              | VL82C88-10QC | 10 MHz      | PLCC-20 |               | CMOS        |
 |              | VL82C88-10CC | 10 MHz      | CDIP-20 |               | CMOS        |
-| NEC          | uPD71088     |             |         |               |             |
+| NEC          | uPD71088C-8  | 8 MHz       | PDIP-20 |               |             |
+|              | uPD71088C-10 | 10 MHz      | PDIP-20 |               |             |
+|              | uPD71088G-8  | 8 MHz       | SOP-20  |               |             |
 |              | uPB8288C     |             | PLCC-20 |               |             |
 |              | uPB8288D     |             | CDIP-20 |               |             |
 | Soviet       | KR1810VG88   |             |         |               | КР1810ВГ88  |
