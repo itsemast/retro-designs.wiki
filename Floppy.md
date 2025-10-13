@@ -1,4 +1,4 @@
-# Floppy
+# Floppy pinout
 
 |   F | N  | N  | F        |
 |----:|---:|:---|:---------|
