@@ -11,3 +11,15 @@
 * CGA (1981)
 * EGA (1984)
 * VGA/MCGA (1987)
+
+# Connectors and pinouts
+
+* [[Floppy]]
+* [[IDE]]
+* [[SCSI]]
+* [[MDA/CGA/EGA]]
+* [[VGA]]
+* [[Serial port]]
+* [[Parallel port]]
+* [[Game port]]
+* [[Keyboard and mouse]]
