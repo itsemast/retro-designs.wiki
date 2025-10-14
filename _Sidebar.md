@@ -14,10 +14,14 @@
 * [[8255 PPI]]
 * [[8259 PIC]]
 * [[8284 Clock Generator]]
+* [[82284 Clock Generator and Ready Interface]]
 * [[8288 Bus Controller]]
+* [[82288 Bus Controller]]
 
 ## Misc
 
+* [[6818 RTC]]
+* [[74LS612 Memory Mapper]]
 * [[8042 KBC]]
 
 # Computers
