@@ -12,11 +12,11 @@
 
 # Chipset
 
-* 6818 (Real Time Clock)
-* 74LS612 (Memory Mapper)
+* [[6818 RTC]]
+* [[74LS612 Memory Mapper]]
 * [[8042 KBC]]
-* 82284 (Clock Generator/Ready Interface)
-* 82288 (Bus Controller)
+* [[82284 Clock Generator and Ready Interface]]
+* [[82288 Bus Controller]]
 * [[8237 DMAC]]
 * [[8254 PIT]]
 * [[8259 PIC]]
