@@ -3,8 +3,8 @@
 | N | PC  | XT  | PS/2 |
 |--:|-----|-----|------|
 | 1 | CLK | CLK | DAT  |
-| 2 | DAT | DAT | DAT2 |
+| 2 | DAT | DAT | NC   |
 | 3 | RES | NC  | GND  |
 | 4 | GND | GND | VCC  |
 | 5 | VCC | VCC | CLK  |
-| 6 |     |     | CLK2 |
+| 6 |     |     | NC   |
